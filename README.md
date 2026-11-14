@@ -14,10 +14,15 @@ Requires **Android 8.0 or newer**. Install the APK over your existing official b
 
 ## Screenshots
 
-![Now Playing, synced lyrics, and playback queue](screenshots/01-listening.jpg)
-![Home recommendations, live radio, and playlist import](screenshots/02-discovery.jpg)
-![Equalizer and Sound Studio](screenshots/03-sound.jpg)
-![Settings and appearance controls](screenshots/04-appearance.jpg)
+<img src="screenshots/01-now-playing.jpg" alt="Now Playing" width="270"> <img src="screenshots/02-synced-lyrics.jpg" alt="Synced lyrics" width="270">
+
+<img src="screenshots/03-playback-queue.jpg" alt="Playback queue" width="270"> <img src="screenshots/04-home.jpg" alt="Home recommendations" width="270">
+
+<img src="screenshots/05-live-radio.jpg" alt="Live radio" width="270"> <img src="screenshots/06-import-playlists.jpg" alt="Playlist import" width="270">
+
+<img src="screenshots/07-equalizer.jpg" alt="Equalizer" width="270"> <img src="screenshots/08-sound-studio.jpg" alt="Sound Studio" width="270">
+
+<img src="screenshots/09-settings.jpg" alt="Settings" width="270"> <img src="screenshots/10-appearance.jpg" alt="Appearance" width="270">
 
 ## Credits
 
